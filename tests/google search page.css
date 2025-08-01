@@ -1,0 +1,41 @@
+.division{
+    display: inline-block;
+    margin: auto;
+    text-align: center;
+}
+
+.logo{
+    height: 100px;
+    width: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.search-bar{
+    width: 400px;
+    display: inline-block;
+    margin-bottom: 25px;
+    border-radius: 20px;
+    border: none;
+    border-color: rgb(239, 240, 240);
+    padding: 10px;
+    box-shadow: 0px 0px 8px 3px rgba(0, 0, 0, 0.1);
+}
+
+.butts{
+    border: none;
+    height: 35px;
+    width:140px;
+    padding: middle;
+    margin-right: 10px;
+    background-color: rgb(238, 236, 236);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.butts:hover{
+    background-color: rgb(231, 228, 228);
+}
+
+.butts:active{
+    background-color: rgb(215, 214, 214);
+}

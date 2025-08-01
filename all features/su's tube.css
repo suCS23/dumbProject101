@@ -1,0 +1,32 @@
+.weewee{
+    height: 200px;
+    width: 360px;
+    border-radius: 5px;
+}
+
+.search-bar{
+    font-size: 20px;
+    border-width: 1px;
+    border-color: black;
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+
+.pfp{
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 20px;
+    height: 40px;
+    width: 40px;
+}
+
+.video-title, .video-info{
+    width: 350px;
+}
+
+.video-division{
+    width: 360px;
+    display: inline-block;
+    margin-left: 20px;
+    vertical-align: top;
+}
